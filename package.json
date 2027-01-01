@@ -59,7 +59,7 @@
     "jest": "^30.5.2",
     "lint-staged": "^17.6.3",
     "next": "^16.5.0",
-    "npm-check-updates": "^22.2.9",
+    "npm-check-updates": "^23.0.0",
     "react": "^19.3.1",
     "rimraf": "^6.1.4",
     "ts-jest": "^29.4.15",
